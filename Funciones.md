@@ -12,11 +12,11 @@ Podemos inventar (casi) cualquier nombre que queramos para nuestra función, al 
 hacemos con las variables. La lista de parámetros especica que información hay que proveer, si
 es que la hay, para poder usar (o llamar) la nueva función.
 Las escribimos de esta forma:
-
+´´´python
 def imprimirDosVeces ( unaCadena ) :
 print ( unaCadena )
 print ( unaCadena )
-
+´´´
 Esta función toma un sólo parámetro, llamado unaCadena. Cualquiera sea ese parámetro (y en
 este punto no tenemos idea cuál es), es impreso en pantalla dos veces.
 Para llamar esta función, tenemos que proveer una cadena. Por ejemplo, podríamos tener un
